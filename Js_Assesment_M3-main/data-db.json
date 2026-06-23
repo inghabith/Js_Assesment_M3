@@ -1,0 +1,16 @@
+{
+  "tickets": [
+    {
+      "nombre": "casa alla",
+      "tipo": "requerimiento",
+      "descripcion": "relax",
+      "estado": "solucionado",
+      "tecnicoId": 2,
+      "tecnicoNombre": "Juan ",
+      "clienteId": 2,
+      "clienteNombre": "Juan ",
+      "fechaCreacion": "2026-06-05",
+      "id": 1
+    }
+  ]
+}

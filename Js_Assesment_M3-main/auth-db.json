@@ -1,0 +1,32 @@
+{
+  "users": [
+    {
+      "id": 1,
+      "username": "admin1",
+      "password": "admin123",
+      "name": "Administrador Principal",
+      "roleId": 1,
+      "rol": "admin"
+    },
+    {
+      "id": 2,
+      "username": "tec1",
+      "password": "tec123",
+      "name": "Juan ",
+      "roleId": 2,
+      "rol": "tecnico"
+    }
+    
+  ],
+  "roles": [
+    {
+      "id": 1,
+      "name": "admin"
+    },
+    {
+      "id": 2,
+      "name": "tecnico"
+    }
+   
+  ]
+}
